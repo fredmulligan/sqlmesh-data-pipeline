@@ -1,0 +1,5 @@
+url,topic,sentiment,brand_safety,first_seen
+bbc.co.uk/sport/rugby/123,sport,positive,safe,2024-01-15
+guardian.com/food/biltong-recipe,food,positive,safe,2024-01-15
+nytimes.com/travel/cape-town,travel,positive,safe,2024-01-15
+espn.com/rugby/springboks,sport,positive,safe,2024-01-15

@@ -1,0 +1,11 @@
+event_id,url,timestamp,geo,device
+1,bbc.co.uk/sport/rugby/123,2024-01-15 10:00:00,UK,mobile
+2,bbc.co.uk/sport/rugby/123,2024-01-15 10:01:00,UK,desktop
+3,bbc.co.uk/sport/rugby/123,2024-01-15 10:02:00,ZA,mobile
+4,guardian.com/food/biltong-recipe,2024-01-15 11:00:00,UK,mobile
+5,guardian.com/food/biltong-recipe,2024-01-15 11:05:00,ZA,mobile
+6,guardian.com/food/biltong-recipe,2024-01-15 11:10:00,ZA,desktop
+7,nytimes.com/travel/cape-town,2024-01-15 12:00:00,US,mobile
+8,nytimes.com/travel/cape-town,2024-01-15 12:30:00,UK,desktop
+9,espn.com/rugby/springboks,2024-01-15 13:00:00,ZA,mobile
+10,espn.com/rugby/springboks,2024-01-15 13:05:00,AU,mobile

@@ -1,0 +1,12 @@
+url,entity_text,entity_type,wikidata_id,confidence
+bbc.co.uk/sport/rugby/123,Springboks,ORG,Q234567,0.95
+bbc.co.uk/sport/rugby/123,South Africa,PLACE,Q258,0.99
+bbc.co.uk/sport/rugby/123,Rugby,SPORT,Q5849,0.98
+guardian.com/food/biltong-recipe,Biltong,FOOD,Q80702,0.97
+guardian.com/food/biltong-recipe,South Africa,PLACE,Q258,0.95
+nytimes.com/travel/cape-town,Cape Town,PLACE,Q5465,0.99
+nytimes.com/travel/cape-town,South Africa,PLACE,Q258,0.98
+nytimes.com/travel/cape-town,Table Mountain,PLACE,Q213360,0.96
+espn.com/rugby/springboks,Springboks,ORG,Q234567,0.97
+espn.com/rugby/springboks,Rugby World Cup,EVENT,Q9448,0.94
+espn.com/rugby/springboks,South Africa,PLACE,Q258,0.99
